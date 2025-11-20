@@ -19,7 +19,7 @@
 
 // ------------ CONFIGURACIÓN ------------
 #define WIFI_SSID "POCO M5s"
-#define WIFI_PASS "Hola.123"
+#define WIFI_PASS "Hola.1234"
 
 #define SERVER_URL "https://proyecto-esp.vercel.app/api/datos"
 
@@ -253,11 +253,7 @@ void app_main(void) {
             // Enviar por HTTP (a Mongo)
             if (send_http_post(json_payload)) {
                 ESP_LOGI(TAG, "Datos guardados en MongoDB vía HTTP");
-            } else {
-                ESP_LOGE(TAG, "Error enviando a MongoDB");
             }
-        } else {
-            ESP_LOGE(TAG, "Error leyendo DHT22");
         }
 
         // vTaskDelay(pdMS_TO_TICKS(3000));

@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "Proyecto",
-    "project_version":    "121ba1c-dirty",
+    "project_version":    "071b036-dirty",
     "project_path":       "C:/Users/manue/emmanuel/Proyecto",
     "idf_path":           "C:/Users/manue/esp/v5.5.1/esp-idf",
     "build_dir":          "C:/Users/manue/emmanuel/Proyecto/build",
